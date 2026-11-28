@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Leather boilpot on Attire's tailor bench (Medieval), as Attire moves complex clothing to Industrial -->
+  <!-- Attire moves complex clothing to Industrial, so the leather boilpot uses its Medieval tailor bench -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[defName="VFEM2_LeatherBoilpot"]/researchPrerequisites</xpath>
     <value>

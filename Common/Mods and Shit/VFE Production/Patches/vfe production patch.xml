@@ -2,8 +2,6 @@
 <Patch>
 
 
-<!-- LARGE MACHINING TABLE -->
-
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ResearchProjectDef[defName="VFE_Manufacturing"]/label</xpath>
 		<value>

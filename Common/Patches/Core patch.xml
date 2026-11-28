@@ -95,8 +95,6 @@
         </nomatch>
     </Operation>
 
-<!-- ELECTRIC SMELTER / ELECTRIC CREMATORIUM / BIOFUEL REFINERY -->
-
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ResearchProjectDef[defName="BiofuelRefining"]/label</xpath>
     <value>
