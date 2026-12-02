@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
-  <!-- Node Research: mark the first production projects as research foundations -->
   <Operation Class="PatchOperationAddModExtension">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_ResearchBench"]</xpath>
     <value>

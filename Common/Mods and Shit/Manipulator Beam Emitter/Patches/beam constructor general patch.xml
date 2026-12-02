@@ -54,4 +54,25 @@
       </costList>
     </value>
   </Operation>
+
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="BC_ArchotechMatterReconstructor"]/researchPrerequisites</xpath>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Expanded Framework</li>
+    </mods>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs</xpath>
+      <value>
+        <VEF.Buildings.HiddenDesignatorsDef>
+          <defName>FernyManipulatorBeamProgProduction_HiddenDesignators</defName>
+          <hiddenDesignators>
+            <li>BC_ArchotechMatterReconstructor</li>
+          </hiddenDesignators>
+        </VEF.Buildings.HiddenDesignatorsDef>
+      </value>
+    </match>
+  </Operation>
 </Patch>
